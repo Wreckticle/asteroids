@@ -1,4 +1,4 @@
-import pygame
+import pygame # type: ignore
 import sys
 from constants import *
 from logger import *
